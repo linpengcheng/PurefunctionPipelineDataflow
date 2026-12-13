@@ -1,4 +1,4 @@
-# Review of the InfoQ Article: "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own" ---- Scientific Explanation of the Tao  
+# Scientific Explanation of the Tao ---- Review of the InfoQ Article: "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own"  
 
 Copyright © 2026.12.13 Lin Pengcheng. All rights reserved.  
 
