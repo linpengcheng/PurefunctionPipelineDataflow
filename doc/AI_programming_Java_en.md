@@ -186,12 +186,12 @@ can be applied unconditionally. For strongly interactive,
 transaction-heavy, complex state-machine, 
 and low-latency event-driven systems, 
 you cannot simply draw a stateless linear pure-function 
-pipeline and stop there; instead, state warehouse, 
-transaction workshops, event pipelines, 
-feedback control, scheduling, idempotence, 
-exception propagation, backpressure, 
-and consistency policies must be explicitly modeled 
-as first-class elements within the model. 
+pipeline and stop there; instead, 
+
+State warehouse, transaction workshops, event pipelines, 
+feedback control, scheduling, idempotence, exception propagation, 
+backpressure, and consistency policies must be explicitly modeled 
+within the model as specialized workshops or warehouse's data or warehouse's schedulers.
 The issue is not that the model is inapplicable; 
 it is that the "simplest form" must not be mistaken 
 for the "only form." Universality comes from the level of 
