@@ -1,4 +1,4 @@
-# AI Programming: Stable APIs Are the Starting Point, Not the End ———— A Review of "InfoQ 2026 Java Trends Report: Java Is Not Obsolete; Stable APIs Actually Make It Easier for AI to Write Good Code"
+# AI Programming: Stable APIs Are the Starting Point, Not the End ———— A Review of "InfoQ Java Trends Report 2026: Java Is Not Obsolete; Stable APIs Actually Make It Easier for AI to Write Good Code"
 
 Copyright © 2027.01.01 Lin Pengcheng. All rights reserved.
 
